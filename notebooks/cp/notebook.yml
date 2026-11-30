@@ -21,6 +21,7 @@ sections:
       - stl/pair
       - stl/queue
       - stl/stack
+      - stl/priority_queue
 
   - section: Math
     notes:
