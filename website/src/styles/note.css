@@ -1,4 +1,4 @@
-/* Rendered note markdown: HackMD's reading layout in the UI kit's type and surfaces. */
+/* Rendered note markdown: HackMD's reading layout in the site's type and surfaces. */
 .note { font-size: 15px; line-height: 1.85; color: #b8b8b8; overflow-wrap: break-word; }
 .note > :first-child { margin-top: 0; }
 .note :is(p, ul, ol, blockquote, pre, table, .code-block, .katex-display) { margin: 0 0 18px; }

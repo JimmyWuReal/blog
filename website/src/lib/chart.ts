@@ -1,4 +1,4 @@
-// Draws a UI kit bar or line chart of daily values as SVG, for /views (its styles are in
+// Draws a bar or line chart of daily values as SVG, for /views (its styles are in
 // pages/views.astro). Pointing at a day, or the arrow keys, show its value in a tooltip.
 import { axisTicks, dayLabel } from './daily';
 
