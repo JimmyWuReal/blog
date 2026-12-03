@@ -29,6 +29,7 @@ sections:
 
   - section: Graph
     notes:
+      - graph/bfs
       - graph/dijkstra
 
   - section: Other
