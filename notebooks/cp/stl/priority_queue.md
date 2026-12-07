@@ -3,7 +3,7 @@ title: Priority Queue
 description: Priority Queue 寫法
 date: 2026-11-30
 tags: stl
-difficulty: 2
+difficulty: 1
 ---
 
 `priority_queue` 每次都會從所有的值中取出優先順序最高的那一個，預設情況下， `int` 會是數值最大的那一個。 
