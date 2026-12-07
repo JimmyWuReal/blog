@@ -18,6 +18,8 @@ sections:
   - section: STL
     notes:
       - stl/vector
+      - stl/char
+      - stl/string
       - stl/pair
       - stl/queue
       - stl/stack
