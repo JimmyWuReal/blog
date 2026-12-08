@@ -23,7 +23,11 @@ sections:
       - stl/pair
       - stl/queue
       - stl/stack
-      - stl/priority_queue
+      - stl/priority-queue
+
+  - section: Techniques
+    notes:
+      - techniques/prefix-sum
 
   - section: Math
     notes:
