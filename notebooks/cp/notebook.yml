@@ -29,6 +29,10 @@ sections:
     notes:
       - techniques/prefix-sum
 
+  - section: Data Structures
+    notes: 
+      - data-structures/dsu
+
   - section: Math
     notes:
       - math/fast-power
@@ -37,6 +41,7 @@ sections:
     notes:
       - graph/bfs
       - graph/dijkstra
+      - graph/mst
 
   - section: Other
     notes:
