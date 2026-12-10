@@ -58,7 +58,7 @@ int find(int x) {
 `same` 回傳兩個的根節點是否一樣
 
 ```cpp
-int same(int a, int b) {
+bool same(int a, int b) {
     return find(a)==find(b); 
 }
 ```
@@ -93,7 +93,7 @@ public:
 
     int find(int x) {
         if (parent[x]==x) return x; 
-        return parent[x]=find(p[x]); 
+        return parent[x]=find(parent[x]); 
     }
 
     bool same(int a, int b) {
